@@ -25,7 +25,6 @@ export default async function handler(request, response) {
             headers: {
                 // Send the Authorization header received from your extension
                 'Authorization': authorizationHeader,
-                'Origin': 'https://steamcommunity.com',
                 // Optional: Helps ensure connection is established
                 'User-Agent': 'CSFloat-Extension-Proxy' 
             }
